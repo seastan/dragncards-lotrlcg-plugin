@@ -1,0 +1,5 @@
+{
+  "cardFling": {
+    "actionList": [["DISCARD_CARD", "$ACTIVE_CARD"]]
+  }
+}
