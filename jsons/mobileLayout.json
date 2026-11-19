@@ -13,14 +13,14 @@
       "playerNHand":          {"groupId": "playerNHand",          "type": "fan", "direction": "horizontal", "left": 0,    "top": "5/6", "width": 1,    "height": "1/6", "perspective": "self", "style": {"background": "rgba(0, 0, 0, 0.3)"}}
     },
     "hiddenPiles": [
-      "sharedEncounterDeck",
-      "sharedEncounterDiscard",
+      {"groupId": "sharedEncounterDeck",    "showWhenEmpty": true},
+      {"groupId": "sharedEncounterDiscard", "showWhenEmpty": true},
       "sharedEncounterDeck2",
       "sharedEncounterDiscard2",
+      {"groupId": "playerNDeck",            "showWhenEmpty": true},
+      {"groupId": "playerNDiscard",         "showWhenEmpty": true},
       "sharedSetAside",
       "sharedVictory",
-      "playerNDeck",
-      "playerNDiscard",
       "playerNSideboard",
       "sharedExtra1",
       "sharedExtra2",
