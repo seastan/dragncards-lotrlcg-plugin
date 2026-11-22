@@ -7,6 +7,14 @@
                 "actionList": ["TOGGLE_EXHAUST", "$ACTIVE_CARD"]
             },
             {
+                "label": "id:commitUncommitFromQuest",
+                "actionList": "toggleCommit",
+                "showIf": ["OR",
+                    ["EQUAL", "$ACTIVE_FACE.type", "Hero"],
+                    ["EQUAL", "$ACTIVE_FACE.type", "Ally"]
+                ]
+            },
+            {
                 "label": "id:preventRefresh",
                 "actionList": "togglePreventRefresh"
             },
