@@ -39,7 +39,8 @@
                     "code": [
                         ["LOG", "{{$ALIAS_N}} set the layout for 1 player."],
                         ["SET_LAYOUT", "shared", "layout1Player"],
-                        ["SET", "/numPlayers", 1]
+                        ["SET", "/numPlayers", 1],
+                        ["COND", ["NOT", "$GAME.loadedADeck"], [["SHOW_MODAL", "player1", "prebuilt_deck"]]]
                     ]
                 },
                 {
@@ -48,7 +49,8 @@
                     "code": [
                         ["LOG", "{{$ALIAS_N}} set the layout for 2 players."],
                         ["SET_LAYOUT", "shared", "layout2Player"],
-                        ["SET", "/numPlayers", 2]
+                        ["SET", "/numPlayers", 2],
+                        ["COND", ["NOT", "$GAME.loadedADeck"], [["SHOW_MODAL", "player1", "prebuilt_deck"]]]
                     ]
                 },
                 {
@@ -57,7 +59,8 @@
                     "code": [
                         ["LOG", "{{$ALIAS_N}} set the layout for 3 players."],
                         ["SET_LAYOUT", "shared", "layout3Player"],
-                        ["SET", "/numPlayers", 3]
+                        ["SET", "/numPlayers", 3],
+                        ["COND", ["NOT", "$GAME.loadedADeck"], [["SHOW_MODAL", "player1", "prebuilt_deck"]]]
                     ]
                 },
                 {
@@ -66,7 +69,8 @@
                     "code": [
                         ["LOG", "{{$ALIAS_N}} set the layout for 4 players."],
                         ["SET_LAYOUT", "shared", "layout4Player"],
-                        ["SET", "/numPlayers", 4]
+                        ["SET", "/numPlayers", 4],
+                        ["COND", ["NOT", "$GAME.loadedADeck"], [["SHOW_MODAL", "player1", "prebuilt_deck"]]]
                     ]
                 },
                 {
@@ -75,7 +79,8 @@
                     "code": [
                         ["LOG", "{{$ALIAS_N}} set the layout for 2-handed."],
                         ["SET_LAYOUT", "shared", "layout2Handed"],
-                        ["SET", "/numPlayers", 2]
+                        ["SET", "/numPlayers", 2],
+                        ["COND", ["NOT", "$GAME.loadedADeck"], [["SHOW_MODAL", "player1", "prebuilt_deck"]]]
                     ]
                 }
             ]

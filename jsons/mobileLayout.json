@@ -2,7 +2,7 @@
   "mobileLayout": {
     "cardSize": 12,
     "rowSpacing": 3,
-    "defaultFavorites": ["game:D", "game:E", "token:1", "token:2", "token:3", "card:A", "card:Q"],
+    "defaultFavorites": ["game:W", "token:1", "token:2", "token:3"],
     "regions": {
       "sharedMainQuest":        {"groupId": "sharedMainQuest",        "type": "row",  "direction": "horizontal", "left": 0,    "top": 0,     "width": 0.3,  "height": "1/7"},
       "sharedActiveLocation":   {"groupId": "sharedActiveLocation",   "type": "row",  "direction": "horizontal", "left": 0.3,  "top": 0,     "width": 0.28, "height": "1/7"},
