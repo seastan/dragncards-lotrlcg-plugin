@@ -15,7 +15,7 @@
       "playerNPlay3":           {"groupId": "playerNPlay3",           "type": "row",  "direction": "horizontal", "left": 0,    "top": "5/7", "width": 0.6,  "height": "1/7"},
       "playerNDeck":            {"groupId": "playerNDeck",            "type": "pile", "direction": "horizontal", "left": 0.6,  "top": "5/7", "width": 0.2,  "height": "1/7"},
       "playerNDiscard":         {"groupId": "playerNDiscard",         "type": "pile", "direction": "horizontal", "left": 0.8,  "top": "5/7", "width": 0.2,  "height": "1/7"},
-      "playerNHand":            {"groupId": "playerNHand",            "type": "fan",  "direction": "horizontal", "left": 0,    "top": "6/7", "width": 1,    "height": "1/7", "style": {"background": "rgba(0, 0, 0, 0.3)"}}
+      "playerNHand":            {"groupId": "playerNHand",            "type": "fan",  "direction": "horizontal", "left": 0,    "top": "6/7", "width": 1,    "height": "1/7", "perspective": "panel", "style": {"background": "rgba(0, 0, 0, 0.3)"}}
     },
     "textBoxes": {
       "roundAdvancement": {"label": "", "left": 0, "top": 0, "width": 1, "height": "4%", "visible": false, "hover": true,
