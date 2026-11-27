@@ -387,7 +387,7 @@
         "POST_SET_LAYOUT": {
           "args": [],
           "code": [
-            ["ADJUST_ALL_PLAYER_REGION_SIZES", 90],
+            ["ADJUST_ALL_PLAYER_REGION_SIZES", 100],
             ["UPDATE_ADVANCE_BUTTON"],
             ["UPDATE_HELPER_TEXT_VISIBILITY"]
           ]
