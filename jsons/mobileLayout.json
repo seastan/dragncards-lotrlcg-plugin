@@ -19,16 +19,6 @@
     "textBoxes": {
       "roundAdvancement": {"label": "", "left": 0, "top": 0, "width": 1, "height": "4%", "visible": false, "hover": true,
         "style": {"fontSize": "12px", "lineHeight": "14px", "textAlign": "center", "whiteSpace": "normal", "padding": "0 8px", "background": "rgba(0, 0, 0, 0.75)", "border": "none", "borderBottom": "1px solid rgba(255, 255, 255, 0.15)"}}
-    },
-    "hiddenPiles": [
-      "sharedEncounterDeck2",
-      "sharedEncounterDiscard2",
-      "sharedSetAside",
-      "sharedVictory",
-      "playerNSideboard",
-      "sharedExtra1",
-      "sharedExtra2",
-      "sharedExtra3"
-    ]
+    }
   }
 }
